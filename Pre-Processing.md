@@ -7,7 +7,8 @@ The pre-processing step is the first in the pipeline and scales the images pixel
 * Normalize - Scale data using the per-channel L2 norm
 
 ## Example
-The pre-processor is passed as the first argument in the 'Pipeline' 
+The pre-processor is passed as the first argument in the 'Pipeline' object's initilizer.  
+ 
 ```python
 pipe = Pipeline(pre_processor=pre_processor, 
                 feature_extractor=fe,
@@ -18,3 +19,19 @@ pipe = Pipeline(pre_processor=pre_processor,
                 target_bands=target_bands, target_fwhm=target_fwhm,
                 post_processor='CRF')
 ```
+The 'pre_processor' is a list of strings or 'ImagePreprocessor' objects denoting the preprocessing operation. For example,
+```python
+pre_processor = ['MinMaxScaler']
+```
+scales the pixel value in each channel to . The 
+```python
+pre_processor = [ImagePreprocessor(mode='PCA', PCA_components=0.99)]
+```
+can be used to perform . 
+```python
+pre_processor = ['StandardScaler', 'MinMaxScaler']
+``` 
+
+```python
+pre_processor = [ImagePreprocessor(mode='PCA', PCA_components=0.99), 'MinMaxScaler']
+``` 
