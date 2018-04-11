@@ -16,5 +16,5 @@ pipe = Pipeline(pre_processor=pre_processor,
                 target_bands=target_bands, target_fwhm=target_fwhm,
                 post_processor='CRF')
 ```
-The argument 'post_processor' can be passed 'None', 'MRF', or 'CRF'. 'None' denotes that no postprocessing will be used by the pipeline. 'MRF' or 'CRF' denote that grid-structured pairwise Markov random fields or fully-connected pairwise conditional random fields will be used. The parameters of the 'MRF' and the 'CRF' are automatically tuned inside the pipeline using grid-search over the validation set, therefore users do not have to set any parameter while using these options.
+The argument 'post_processor' can be passed 'None', 'MRF', or 'CRF'. 'None' denotes that no postprocessing will be used by the pipeline. 'MRF' or 'CRF' denote the use of grid-structured pairwise Markov random fields or fully-connected pairwise conditional random fields, respectively. The parameters of the 'MRF' and the 'CRF' are automatically tuned inside the pipeline using grid-search over the validation set, therefore users do not have to set any parameter while using these options.
 
