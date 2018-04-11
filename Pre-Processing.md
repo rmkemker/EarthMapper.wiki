@@ -33,7 +33,6 @@ Multiple pre-processing steps can be cascading by passing a list of operations a
 ```python
 pre_processor = ['StandardScaler', 'MinMaxScaler']
 ``` 
-and
 ```python
 pre_processor = [ImagePreprocessor(mode='PCA', PCA_components=0.99), 'MinMaxScaler']
 ``` 
