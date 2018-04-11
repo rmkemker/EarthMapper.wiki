@@ -50,5 +50,5 @@ SMCAE is a deep spatial-spectral feature extraction introduced in [2].  Pre-trai
 The `fe` list of SMCAE objects can then be passed to the EarthMapper in the `feature_extraction` argument.  There are five pre-trained MCAEs provided with our software.  Some of our examples include how to use SMCAE with the rest of the pipeline.
 
 ### References
-1. Kemker, R., Luu, R., and Kanan C. [Low-Shot Learning for the Semantic Segmentation of Remote Sensing Imagery](https://arxiv.org/abs/1803.09824). In review at the IEEE Transactions on Geoscience and Remote Sensing (TGRS).
-2. Kemker, R., Kanan C. (2017) [Self-Taught Feature Learning for Hyperspectral Image Classification](http://ieeexplore.ieee.org/document/7875467/). IEEE Transactions on Geoscience and Remote Sensing (TGRS), 55(5): 2693-2705. 10.1109/TGRS.2017.26516391. 
+1. Kemker, R., Kanan C. (2017) [Self-Taught Feature Learning for Hyperspectral Image Classification](http://ieeexplore.ieee.org/document/7875467/). IEEE Transactions on Geoscience and Remote Sensing (TGRS), 55(5): 2693-2705. 10.1109/TGRS.2017.26516391. 
+2. Kemker, R., Luu, R., and Kanan C. [Low-Shot Learning for the Semantic Segmentation of Remote Sensing Imagery](https://arxiv.org/abs/1803.09824). In review at the IEEE Transactions on Geoscience and Remote Sensing (TGRS).
