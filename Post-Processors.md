@@ -5,7 +5,7 @@ Two undirected graphical models are available for postprocessing. They are:
 * Fully-connected pairwise Conditional random fields (CRF)
 
 ## Usage
-A string denoting the post-processor is supplied as the last argument in the 'Pipeline' object's initializer. 
+A string denoting the post-processor is supplied as the last argument (post_processor) in the 'Pipeline' object's initializer. 
 ```python
 pipe = Pipeline(pre_processor=pre_processor, 
                 feature_extractor=fe,
