@@ -6,7 +6,7 @@
 * Normalize - Scale data using the per-channel L2 norm
 
 ## Example
-`
+```python
 pipe = Pipeline(pre_processor=pre_processor, 
                 feature_extractor=fe,
                 feature_spatial_padding = padding, 
@@ -15,4 +15,4 @@ pipe = Pipeline(pre_processor=pre_processor,
                 source_fwhm=source_fwhm,
                 target_bands=target_bands, target_fwhm=target_fwhm,
                 post_processor='CRF')
-`
+```
