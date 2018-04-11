@@ -12,6 +12,14 @@ We have two versions of the SVM Workflow.  The `svm_cv_workflow.py` performs k-f
 * `max_iter` - (Int) The maximum number of iteration for the SVM classifier to run.
 * `refit` - (Boolean) Used in `svm_workflow.py` to refit the SVM with the combined train/validation data after the optimal hyperparameters have been discovered.  The default is `True`.
 
+An example of this being used is as follows:
+
+```python
+from classifier.svm_cv_workflow import SVMWorkflow
+clf = SVMWorkflow(cv=7)
+```
+The `clf` object can be passed to the EarthMapper pipeline in the `classifier` argument.
+
 ## Random Forest
 
 TODO
