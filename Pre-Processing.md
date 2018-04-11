@@ -19,6 +19,8 @@ pipe = Pipeline(pre_processor=pre_processor,
                 target_bands=target_bands, target_fwhm=target_fwhm,
                 post_processor='CRF')
 ```
+\
+\
 The 'pre_processor' is a list of strings or 'ImagePreprocessor' objects denoting the preprocessing operation. For example,
 ```python
 pre_processor = ['MinMaxScaler']
@@ -28,8 +30,8 @@ selects the MinMaxScaler preprocessing. Other valid strings are 'StandardScaler'
 pre_processor = [ImagePreprocessor(mode='PCA', PCA_components=0.99)]
 ```
 This performs principal component analysis (PCA) on the image pixels and outputs the projections on to the axes explaining 99% of the variance in the data.
-
-
+\
+\
 Multiple pre-processing steps can be cascading by passing a list of operations as shown below:
 ```python
 pre_processor = ['StandardScaler', 'MinMaxScaler']
