@@ -36,3 +36,4 @@ pre_processor = ['StandardScaler', 'MinMaxScaler']
 ```python
 pre_processor = [ImagePreprocessor(mode='PCA', PCA_components=0.99), 'MinMaxScaler']
 ``` 
+In these examples, the output obtained from standardization and PCA are scaled to 0-1 range in the preprocessing step.
