@@ -23,13 +23,14 @@ The 'pre_processor' is a list of strings or 'ImagePreprocessor' objects denoting
 ```python
 pre_processor = ['MinMaxScaler']
 ```
-selects the MinMaxScaler preprocessing. Other valid strings are 'StandardScaler', 'PCA', and 'Normalize'. When a string is used to denote the preprocessing operation, the defaults are used for the parameters of the pre-processor. The parameters of the pre-processor can be adjusted using the 'ImagePreprocessor' object as shown below.    
+selects the MinMaxScaler preprocessing. Other valid strings are 'StandardScaler', 'PCA', and 'Normalize'. When a string is used to denote the preprocessing operation, the defaults are used for the parameters of the pre-processor. The parameters of the pre-processor can be adjusted using the 'ImagePreprocessor' object as shown below: 
 ```python
 pre_processor = [ImagePreprocessor(mode='PCA', PCA_components=0.99)]
 ```
 This performs principal component analysis (PCA) on the image pixels and outputs the projections on to the axes explaining 99% of the variance in the data.
 
-Multiple pre-processing steps can be cascading by passing a list of operations as shown below.
+
+Multiple pre-processing steps can be cascading by passing a list of operations as shown below:
 ```python
 pre_processor = ['StandardScaler', 'MinMaxScaler']
 ``` 
