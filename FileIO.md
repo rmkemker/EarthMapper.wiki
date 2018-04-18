@@ -43,7 +43,6 @@ This extracts patches from a large remote sensing image.  The difference between
 from fileIO.utils import patch_extractor_with_mask
 patch_array = patch_extractor_with_mask(input_data, input_mask, num_patches=50, patch_size=16)
 ```
-
 ## AVIRIS
 
 Processes [AVIRIS](https://aviris.jpl.nasa.gov/) hyperspectral imagery.  
