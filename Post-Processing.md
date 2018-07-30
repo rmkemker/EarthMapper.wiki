@@ -1,4 +1,4 @@
-# Post-Processors
+# Post-Processing
 Two undirected graphical models are available for postprocessing. They are:
 
 * Grid-structured pairwise Markov random fields (MRF)
